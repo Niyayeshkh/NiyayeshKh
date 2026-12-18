@@ -3,7 +3,7 @@
 
 # Hi, I'm Niyayesh Khazaee 👋
 
-### Python Developer · Full-Stack Developer · Security Learner
+### Python Developer · Full-Stack Developer · Desktop Application Developer
 
 <br/>
 
@@ -31,13 +31,15 @@
 
 <img align="right" width="300" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" alt="Coding"/>
 
-Hi! I'm **Niyayesh Khazaee**, a passionate developer who enjoys turning ideas into real-world web applications.
+Hi! I'm **Niyayesh Khazaee**, a developer passionate about building practical software and turning ideas into real-world applications.
 
 - 💻 Full-Stack Developer
 - 🐍 Python & JavaScript enthusiast
-- 🌱 Currently learning Network Security
-- 🚀 Building and improving web projects
-- ☕ Always learning something new
+- 🖥️ Independent Desktop Application Developer
+- 🌐 Interested in web application development
+- 🔒 Currently learning Network Security
+- 🚀 Building software projects from the ground up
+- ☕ Always learning and exploring new technologies
 - 📍 Mashhad, Iran
 
 <br clear="right"/>
@@ -52,7 +54,7 @@ Hi! I'm **Niyayesh Khazaee**, a passionate developer who enjoys turning ideas in
 
 <img src="https://skillicons.dev/icons?i=python,javascript,html,css" alt="Languages"/>
 
-### Tools & Technologies
+### Frameworks & Technologies
 
 <img src="https://skillicons.dev/icons?i=django,git,github,vscode,docker,postgresql" alt="Tools"/>
 
@@ -62,31 +64,73 @@ Hi! I'm **Niyayesh Khazaee**, a passionate developer who enjoys turning ideas in
 
 ## 🚀 Featured Projects
 
-<table align="center">
+### 🖥️ Desktop Applications
+
+Independently designed and developed desktop applications, built from the ground up.
+
+<table width="100%">
+<tr>
+<td width="33%" valign="top">
+
+<h3>🌿 MoodyWoody</h3>
+
+A desktop productivity application designed to help users organize daily tasks, manage routines, and stay productive.
+
+**Platform:** Desktop
+
+**Role:** Solo Developer
+
+</td>
+<td width="33%" valign="top">
+
+<h3>🎙️ SPARK</h3>
+
+A voice-first desktop assistant designed to make everyday interactions, task management, and personal productivity more intuitive.
+
+**Platform:** Desktop
+
+**Role:** Solo Developer
+
+</td>
+<td width="33%" valign="top">
+
+<h3>🎓 STUDIA</h3>
+
+An educational desktop assistant focused on helping students record classes, organize academic tasks, and manage their learning journey.
+
+**Platform:** Desktop
+
+**Role:** Solo Developer
+
+**Status:** In Development
+
+</td>
+</tr>
+</table>
+
+### 🌐 Web Projects
+
+<table width="100%">
 <tr>
 <td width="50%" valign="top">
 
-### 🔍 AdrIntel
+<h3>🔍 AdrIntel</h3>
 
-A web project focused on delivering a useful digital experience.
-
-<br/>
+A web platform with a supporting digital presence provided through Tooka Dev.
 
 <a href="https://adrintel.com/">
-  <img src="https://img.shields.io/badge/Visit%20Website-0F766E?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit AdrIntel"/>
+<img src="https://img.shields.io/badge/Visit%20Website-0F766E?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit AdrIntel"/>
 </a>
 
 </td>
 <td width="50%" valign="top">
 
-### 💡 Tooka Dev
+<h3>🧩 Tooka Dev</h3>
 
-A web development project with a focus on functionality and design.
-
-<br/>
+The supporting website for AdrIntel, providing its web presence and related digital services.
 
 <a href="https://tooka-dev.ir/">
-  <img src="https://img.shields.io/badge/Visit%20Website-0F766E?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit Tooka Dev"/>
+<img src="https://img.shields.io/badge/Visit%20Website-0F766E?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit Tooka Dev"/>
 </a>
 
 </td>
@@ -94,40 +138,23 @@ A web development project with a focus on functionality and design.
 <tr>
 <td width="50%" valign="top">
 
-### ⚖️ Doxly
+<h3>⚖️ Dadhoosh AI (Doxly)</h3>
 
-A legal document management web application.
+A legal document management web application designed to simplify document-related workflows.
 
-<br/>
-
-<a href="http://45.149.77.150:8000/">
-  <img src="https://img.shields.io/badge/Open%20Doxly-0F766E?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Open Doxly"/>
+<a href="https://dadhooshai.ir/">
+<img src="https://img.shields.io/badge/Visit%20Website-0F766E?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit Dadhoosh AI"/>
 </a>
-
-<br/><br/>
-
-<details>
-<summary>ℹ️ Project Status</summary>
-
-<br/>
-
-**Doxly is currently under development.**
-
-This project is being actively developed and improved. Some features may still be incomplete.
-
-</details>
 
 </td>
 <td width="50%" valign="top">
 
-### 🤖 AutoML
+<h3>💊 FSH Pharmacy</h3>
 
-An ongoing project exploring machine learning workflows and web application development.
+Contributed to the frontend development of a pharmacy customer club website, including its landing page.
 
-<br/>
-
-<a href="https://github.com/Niyayeshkh">
-  <img src="https://img.shields.io/badge/Explore%20Projects-0F766E?style=for-the-badge&logo=github&logoColor=white" alt="Explore Projects"/>
+<a href="https://fshpharmacy.app/">
+<img src="https://img.shields.io/badge/Visit%20Website-0F766E?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit FSH Pharmacy"/>
 </a>
 
 </td>
@@ -157,11 +184,13 @@ An ongoing project exploring machine learning workflows and web application deve
 <div align="center">
 
 | Goal | Status |
-|---|---|
+|:---|:---:|
 | 🐍 Improve Python skills | In Progress |
+| 🖥️ Develop independent desktop applications | In Progress |
 | 🌐 Build better web applications | In Progress |
 | 🔒 Learn Cybersecurity | Learning |
-| 💡 Create challenging projects | Always |
+| 🎓 Develop STUDIA | In Progress |
+| 💡 Explore new technologies | Always |
 
 </div>
 
